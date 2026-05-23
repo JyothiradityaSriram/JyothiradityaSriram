@@ -31,5 +31,5 @@ AWS | Docker | Kubernetes | Jenkins | Terraform | Linux | Git | Python | Shell S
 - AI for DevOps
 
 ## Connect With Me
-LinkedIn: YOUR_LINK
+LinkedIn: https://www.linkedin.com/in/sriram-kastala-578b48272/
 GitHub: https://github.com/JyothiradityaSriram
